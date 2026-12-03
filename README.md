@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/brand/makilab-banner.png" alt="MakiLab" width="100%">
+</p>
+
 # 3D Human Atlas Explorer (Indonesian Edition & Tanya Maki AI)
 
 An interactive 3D human anatomy explorer built with React 19, Three.js, Vite, and shadcn/ui. Explore the human body reference with **2,234 individually selectable meshes**, **15 anatomical systems**, and **3,432 named concepts** with Indonesian medical terminology, an interactive **Medical Terminology Lab**, and integrated AI assistance.
